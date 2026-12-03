@@ -9,7 +9,8 @@ export default function Home() {
         <Link href="/datenschutz">Datenschutz</Link>
         <Link href="/lizenz">Lizenz</Link>
         <Link href="/ueberuns">About us</Link>
-        <Link href="/kontakt">About us</Link>
+        <Link href="/kontakt">Kontakt</Link>
+        <Link href="/impressum">Impressum</Link>
       </main>
     </div>
   );
