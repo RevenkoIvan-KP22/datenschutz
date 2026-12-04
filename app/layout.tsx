@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
@@ -19,8 +20,20 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
-      <body>{children}</body>
+    <html lang="de" className={`${geistSans.variable} ${geistMono.variable}`}>
+      <body>
+        {children}
+        <footer>
+          <Link href="/">Startseite</Link>
+          <Link href="/datenschutz">Datenschutz</Link>
+          <Link href="/lizenz">Lizenz</Link>
+          <Link href="/ueberuns">About us</Link>
+          <Link href="/kontakt">Kontakt</Link>
+          <Link href="/impressum">Impressum</Link>
+          <Link href="/barrierefreiheit">Barrierefreiheitserklärung</Link>
+          <Link href="/spiel">Spiel</Link>
+        </footer>
+      </body>
     </html>
   );
 }
