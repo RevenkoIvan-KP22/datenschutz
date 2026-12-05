@@ -2,6 +2,7 @@
 
 import type { FormEvent } from "react";
 import styles from "./page.module.css";
+import Link from "next/link";
 
 export default function ContactForm() {
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
@@ -29,6 +30,8 @@ export default function ContactForm() {
         <label htmlFor="anliegen">Anliegen*</label>
         <textarea id="anliegen" name="anliegen" rows={6} required />
       </div>
+
+      <p>Wir werden Ihre Daten zur Bearbeitung Ihrer Anfrage verarbeiten. <Link href="/datenschutz">Datenschutzerklärung</Link></p>
 
       <p>* Pflichtfeld</p>
 
