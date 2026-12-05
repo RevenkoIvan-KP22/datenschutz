@@ -1,5 +1,10 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import styles from "./page.module.css"
+
+export const metadata: Metadata = {
+  title: "Spiel",
+};
 
 export default function Home() {
   return (
@@ -7,7 +12,7 @@ export default function Home() {
       <main className={styles.main}>
         <h1>Spiel</h1>
         <Image
-          alt="The game poster."
+          alt="Spielposter: Ein Bogenschütze mit leuchtendem Bogen und einem Runenschwert auf dem Rücken steht nachts auf einer Klippe und blickt über einen Fluss auf eine von Fackeln erleuchtete Burgruine unter dem Vollmond."
           src="/spiel_poster.png"
           width={1678}
           height={937}

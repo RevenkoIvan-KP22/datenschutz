@@ -23,6 +23,16 @@
   resize: vertical;
 }
 
+.form input[aria-invalid="true"],
+.form textarea[aria-invalid="true"] {
+  border-color: var(--error);
+  box-shadow: 0 0 0 1px var(--error);
+}
+
+.error {
+  color: var(--error);
+}
+
 .form button {
   align-self: flex-start;
   font: inherit;

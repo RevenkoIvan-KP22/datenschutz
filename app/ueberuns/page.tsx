@@ -1,10 +1,15 @@
+import type { Metadata } from "next";
 import styles from "./page.module.css"
+
+export const metadata: Metadata = {
+  title: "Über uns",
+};
 
 export default function Home() {
   return (
     <div className={styles.page}>
       <main className={styles.main}>
-        <h1>About us</h1>
+        <h1>Über uns</h1>
         <h3>Softwareprodukt</h3>
 
         <h4>Generelle Beschreibung des Produkts</h4>

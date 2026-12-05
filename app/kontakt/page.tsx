@@ -1,5 +1,10 @@
+import type { Metadata } from "next";
 import styles from "./page.module.css"
 import ContactForm from "./ContactForm"
+
+export const metadata: Metadata = {
+  title: "Kontakt",
+};
 
 export default function Home() {
   return (
