@@ -1,4 +1,15 @@
 .poster {
-  max-width: 100%;
+  max-width: min(1200px, 100%, 70vh * 1678 / 937);
   height: auto;
+}
+
+.requirements {
+  border-collapse: collapse;
+}
+
+.requirements th,
+.requirements td {
+  border: 1px solid;
+  padding: 8px 12px;
+  text-align: left;
 }

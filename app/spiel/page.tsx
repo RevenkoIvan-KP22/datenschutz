@@ -15,6 +15,43 @@ export default function Home() {
           className={styles.poster}
           loading="eager"
         />
+        <table className={styles.requirements}>
+          <caption>Systemanforderungen</caption>
+          <thead>
+            <tr>
+              <th scope="col">Komponente</th>
+              <th scope="col">Minimum</th>
+              <th scope="col">Empfohlen</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Betriebssystem</th>
+              <td>Windows 10 (64-Bit)</td>
+              <td>Windows 11 (64-Bit)</td>
+            </tr>
+            <tr>
+              <th scope="row">Prozessor</th>
+              <td>AMD Ryzen 5 7600 / Intel Core i5-13600K</td>
+              <td>AMD Ryzen 7 7800X3D / Intel Core i7-14700K</td>
+            </tr>
+            <tr>
+              <th scope="row">Arbeitsspeicher</th>
+              <td>16 GB</td>
+              <td>32 GB</td>
+            </tr>
+            <tr>
+              <th scope="row">Grafikkarte</th>
+              <td>Intel Arc B580 (12 GB) / AMD Radeon RX 7600 XT (16 GB)</td>
+              <td>NVIDIA GeForce RTX 4070 (12 GB) / AMD Radeon RX 7800 XT (16 GB)</td>
+            </tr>
+            <tr>
+              <th scope="row">Speicherplatz</th>
+              <td>50 GB verfügbarer Speicherplatz</td>
+              <td>50 GB SSD-Speicherplatz</td>
+            </tr>
+          </tbody>
+        </table>
       </main>
     </div>
   );
