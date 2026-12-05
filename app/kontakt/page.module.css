@@ -1,0 +1,31 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  max-width: 500px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.form input,
+.form textarea {
+  font: inherit;
+  padding: 8px;
+  border: 1px solid;
+}
+
+.form textarea {
+  resize: vertical;
+}
+
+.form button {
+  align-self: flex-start;
+  font: inherit;
+  padding: 8px 16px;
+  cursor: pointer;
+}
