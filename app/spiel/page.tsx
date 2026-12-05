@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import styles from "./page.module.css"
+import CartButton from "./CartButton";
 
 export const metadata: Metadata = {
   title: "Spiel",
@@ -20,6 +21,7 @@ export default function Home() {
           className={styles.poster}
           loading="eager"
         />
+        <CartButton />
         <table className={styles.requirements}>
           <caption>Systemanforderungen</caption>
           <thead>

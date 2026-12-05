@@ -3,6 +3,7 @@
   --foreground: var(--deep-twilight);
   --focus-ring: var(--french-blue);
   --error: #9d0208;
+  --surface: var(--frosted-blue-2);
   --deep-twilight: #03045eff;
   --french-blue: #023e8aff;
   --bright-teal-blue: #0077b6ff;
@@ -20,6 +21,7 @@
     --foreground: var(--light-cyan);
     --focus-ring: var(--turquoise-surf);
     --error: #ffb4b4;
+    --surface: var(--french-blue);
   }
 }
 
@@ -133,7 +135,7 @@ footer a {
   padding-block: 0.25rem;
 }
 
-@media (min-width: 64rem) and (min-height: 40rem) {
+@media (min-width: 72rem) and (min-height: 40rem) {
   html {
     scroll-padding-bottom: 6rem;
   }

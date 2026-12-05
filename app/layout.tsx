@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Geist } from "next/font/google";
+import CookieBanner, { CookieSettingsButton } from "./_components/CookieBanner";
+import VisitStatistics from "./_components/VisitStatistics";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -14,13 +16,15 @@ export const metadata: Metadata = {
     default: "Revenko Entertainment",
   },
   description:
-    "Revenko Entertainment GmbH aus Wien entwickelt ein Open-World-Action-Rollenspiel mit Fantasy- und Sci-Fi-Elementen.",
+    "Revenko Entertainment GmbH aus Wien entwickelt ein Open-World-Action-Rollenspiel mit Fantasy-Elementen.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="de" className={geistSans.variable}>
       <body>
+        <CookieBanner />
+        <VisitStatistics />
         {children}
         <footer>
           <nav aria-label="Fußzeile">
@@ -33,6 +37,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               <li><Link href="/impressum">Impressum</Link></li>
               <li><Link href="/barrierefreiheit">Barrierefreiheitserklärung</Link></li>
               <li><Link href="/spiel">Spiel</Link></li>
+              <li><CookieSettingsButton /></li>
             </ul>
           </nav>
         </footer>
