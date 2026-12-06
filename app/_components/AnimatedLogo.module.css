@@ -1,0 +1,82 @@
+.logo {
+  display: block;
+  width: 10rem;
+  height: auto;
+}
+
+.bow,
+.sword {
+  transform-box: view-box;
+  transform-origin: 120px 120px;
+  animation-duration: 1.4s;
+  animation-fill-mode: both;
+}
+
+.bow {
+  animation-name: bow-in;
+}
+
+.sword {
+  animation-name: sword-in;
+}
+
+.word {
+  animation: word-in 0.7s ease-out 1.3s both;
+}
+
+.word + .word {
+  animation-delay: 1.45s;
+}
+
+@keyframes bow-in {
+  from {
+    opacity: 0;
+    transform: translateX(-70px) rotate(45deg);
+    animation-timing-function: ease-out;
+  }
+  50% {
+    opacity: 1;
+    transform: translateX(0) rotate(45deg);
+    animation-timing-function: ease-in-out;
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) rotate(0deg);
+  }
+}
+
+@keyframes sword-in {
+  from {
+    opacity: 0;
+    transform: translateX(70px) rotate(-45deg);
+    animation-timing-function: ease-out;
+  }
+  50% {
+    opacity: 1;
+    transform: translateX(0) rotate(-45deg);
+    animation-timing-function: ease-in-out;
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) rotate(0deg);
+  }
+}
+
+@keyframes word-in {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bow,
+  .sword,
+  .word {
+    animation: none;
+  }
+}

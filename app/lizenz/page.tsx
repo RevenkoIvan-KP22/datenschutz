@@ -39,7 +39,7 @@ export default function Home() {
         <p>Ihre Rechte:</p>
         <ol className={styles['list']}>  
           <li>Sie dürfen die Funktionalität des Programs benutzen.</li>
-          <li>Sie dürfen den Programmcode des Spieles zu ändern oder das Spiel zu dekompilieren, um das Fehlerbehebung ermöglichen zu können.</li>
+          <li>Sie dürfen den Programmcode des Spieles zu ändern oder das Spiel zu dekompilieren, um das Fehlerbehebung gemäß §40e UrhG ermöglichen zu können.</li>
           <li>Sie dürfen eine eigene Kopie des Spieles zur private Nutzung machen.</li>
         </ol>
 

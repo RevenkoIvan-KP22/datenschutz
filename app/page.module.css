@@ -1,6 +1,7 @@
-.logo {
+.picture {
   display: block;
-  width: 10rem;
+  width: 100%;
+  max-width: 60rem;
   height: auto;
 }
 
