@@ -10,7 +10,7 @@ export default function Warenkorb() {
   return (
     <main>
       <h1>Warenkorb</h1>
-      <p className={styles.notice}>Demo-Shop – es findet keine echte Zahlung statt.</p>
+      <p className={styles.notice}>Es gibt keine echte Zahlung, nur Mock.</p>
       <Checkout />
     </main>
   );

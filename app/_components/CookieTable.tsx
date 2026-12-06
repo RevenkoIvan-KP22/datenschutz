@@ -13,15 +13,15 @@ const ENTRIES = [
   {
     name: CART_STORAGE_KEY,
     type: "sessionStorage",
-    purpose: "Inhalt des Warenkorbs",
+    purpose: "Inhalte des Warenkorbs",
     duration: "Bis der Tab geschlossen wird",
     category: "Technisch notwendig",
-    setWhen: "Wenn das Spiel in den Warenkorb gelegt wird",
+    setWhen: "Wenn das Spiel in den Warenkorb hinzugefügt wird",
   },
   {
     name: STATS_COOKIE,
     type: "Cookie",
-    purpose: "Auswertung von Dauer und Häufigkeit des Besuchs der Web-Seite",
+    purpose: "Analyse von Dauer und Häufigkeit des Besuchs der Web-Seite",
     duration: "12 Monate",
     category: "Sitzunganalyze",
     setWhen: "Nur nach \"Akzeptieren\"",

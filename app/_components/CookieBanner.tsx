@@ -30,7 +30,7 @@ export default function CookieBanner() {
         <h2 id="cookie-banner-titel">Cookies</h2>
         <p>
           Wir verwenden technisch notwendige Cookies. Ein Statistik-Cookie setzen wir nur, wenn Sie
-          &quot;Akzeptieren&quot; wählen. Mehr dazu in unserer <Link href="/datenschutz">Datenschutzerklärung</Link>.
+          &quot;Akzeptieren&quot; wählen. <Link href="/datenschutz">Datenschutzerklärung</Link>.
         </p>
         <details className={styles.details}>
           <summary>Details zu Cookies und Speicher</summary>
