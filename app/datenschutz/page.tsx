@@ -10,6 +10,7 @@ export default function Home() {
     <div className={styles.page}>
       <main className={styles.main}>
         <h1>Datenschutz</h1>
+        <p>Stand: 06.12.2026</p>
 
         <h4>1. Verantwortlicher</h4>
         <p>Revenko Entertainment GmbH, Revenko-Gasse 17, 1010 Wien, Österreich</p>

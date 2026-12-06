@@ -1,3 +1,9 @@
+.logo {
+  display: block;
+  width: 10rem;
+  height: auto;
+}
+
 .links {
   list-style: none;
   display: flex;
