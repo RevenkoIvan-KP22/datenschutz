@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import styles from "./page.module.css"
+import CookieTable from "../_components/CookieTable";
 
 export const metadata: Metadata = {
   title: "Datenschutzerklärung",
@@ -53,7 +54,8 @@ export default function Home() {
         <p>Wir sind gemäß Art. 6 Abs. 1 DSGVO berechtigt, diese Daten zu verarbeiten.</p>
 
         <h4>4. Cookies</h4>
-        <p>Unsere Web-Seite verwendet technische Cookies.</p>
+        <p>Unsere Web-Seite verwendet technische Cookies. Es gibt auch die Statistik-Cookies, die nur nach Ihrem Einwilligung verwendet werden dürfen.</p>
+        <CookieTable />
 
         <h4>5. Hosting</h4>
         <p>Unsere Web-Seite wird bei einem externem Dienstleister gehostet. </p>

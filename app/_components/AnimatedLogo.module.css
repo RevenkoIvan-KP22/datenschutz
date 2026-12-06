@@ -1,82 +1,139 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
 .logo {
   display: block;
   width: 10rem;
   height: auto;
 }
 
+.toggle {
+  font: inherit;
+  font-size: 0.875rem;
+  padding: 0.25rem 0.75rem;
+  color: inherit;
+  background: transparent;
+  border: 2px solid currentColor;
+  cursor: pointer;
+}
+
+.toggle:hover {
+  text-decoration: underline;
+}
+
 .bow,
 .sword {
   transform-box: view-box;
   transform-origin: 120px 120px;
-  animation-duration: 1.4s;
+}
+
+.playing .bow,
+.playing .sword,
+.playing .word {
+  animation-duration: 6s;
+  animation-iteration-count: infinite;
   animation-fill-mode: both;
 }
 
-.bow {
-  animation-name: bow-in;
+.playing .bow {
+  animation-name: bow-loop;
 }
 
-.sword {
-  animation-name: sword-in;
+.playing .sword {
+  animation-name: sword-loop;
 }
 
-.word {
-  animation: word-in 0.7s ease-out 1.3s both;
+.playing .word {
+  animation-name: word-loop;
 }
 
-.word + .word {
-  animation-delay: 1.45s;
+.playing .word + .word {
+  animation-delay: 0.15s;
 }
 
-@keyframes bow-in {
-  from {
+@keyframes bow-loop {
+  0% {
     opacity: 0;
     transform: translateX(-70px) rotate(45deg);
     animation-timing-function: ease-out;
   }
-  50% {
+  11.67% {
     opacity: 1;
     transform: translateX(0) rotate(45deg);
     animation-timing-function: ease-in-out;
   }
-  to {
+  23.33%,
+  85% {
     opacity: 1;
     transform: translateX(0) rotate(0deg);
   }
+  95% {
+    opacity: 0;
+    transform: translateX(0) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(-70px) rotate(45deg);
+  }
 }
 
-@keyframes sword-in {
-  from {
+@keyframes sword-loop {
+  0% {
     opacity: 0;
     transform: translateX(70px) rotate(-45deg);
     animation-timing-function: ease-out;
   }
-  50% {
+  11.67% {
     opacity: 1;
     transform: translateX(0) rotate(-45deg);
     animation-timing-function: ease-in-out;
   }
-  to {
+  23.33%,
+  85% {
     opacity: 1;
     transform: translateX(0) rotate(0deg);
   }
+  95% {
+    opacity: 0;
+    transform: translateX(0) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(70px) rotate(-45deg);
+  }
 }
 
-@keyframes word-in {
-  from {
+@keyframes word-loop {
+  0%,
+  21.67% {
     opacity: 0;
     transform: translateY(24px);
+    animation-timing-function: ease-out;
   }
-  to {
+  33.33%,
+  85% {
     opacity: 1;
+    transform: translateY(0);
+  }
+  95%,
+  100% {
+    opacity: 0;
     transform: translateY(0);
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .bow,
-  .sword,
-  .word {
+  .playing .bow,
+  .playing .sword,
+  .playing .word {
     animation: none;
+  }
+
+  .toggle {
+    display: none;
   }
 }
