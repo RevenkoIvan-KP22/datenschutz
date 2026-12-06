@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import styles from "./page.module.css"
 import CartButton from "./CartButton";
+import BuyGameLink from "../_components/BuyGameLink";
 
 export const metadata: Metadata = {
   title: "Spiel",
@@ -59,6 +60,7 @@ export default function Home() {
             </tr>
           </tbody>
         </table>
+        <BuyGameLink />
       </main>
     </div>
   );

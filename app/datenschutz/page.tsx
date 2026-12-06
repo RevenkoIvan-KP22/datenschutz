@@ -27,12 +27,14 @@ export default function Home() {
 
         <h4>3. Zweck der Verarbeitung</h4>
         <h6>Kontaktdaten: E-Mail-Adresse</h6>
-        <p>Wir verarbeiten Ihre E-Mail-Adresse, um den Lizenzschlüssel des Spiels an Ihnen schicken zu können. </p>
+        <p>Wir verarbeiten Ihre E-Mail-Adresse, um den Lizenzschlüssel des Spiels an Ihnen schicken zu können. 
+          Wir schicken diese E-Mail-Adresse auch an dem Zahlungsdienstleister.</p>
         <p>Wir sind gemäß Art. 6 Abs. 1 DSGVO berechtigt, diese Daten zu verarbeiten.</p>
 
         <h6>Identifikationsdaten: Vorname, Nachname</h6>
         <p>Die Vorname und Nachname aus dem Kontaktformular sind optional. Wir verarbeiten Ihre Vorname und Nachname, um Sie höflich
-          kontaktieren zu können. </p>
+          kontaktieren zu können. Die Vorname und Nachname während der Bestellung des Spieles brauchen wir, damit wir diese Daten an 
+          dem Zahlungsdienstleister schicken können.</p>
         <p>Wir sind gemäß Art. 6 Abs. 1 DSGVO berechtigt, diese Daten zu verarbeiten.</p>
 
         <h6>Technische daten: IP-Adresse, Betriebssystem, User-Agent</h6>
@@ -62,7 +64,7 @@ export default function Home() {
         <h4>6. Zahlung</h4>
         <p>
           Während des Kaufs des Spieles sollen Sie Ihre Zahlungsdaten bei unserem Zahlungsdienstleister eingeben. 
-          Wir schicken an Zahlungsdienstleister Ihre E-Mail-Adresse und Betrag. Wir erhalten Zuruck das Zahlungsstatus und Transaktion-ID.
+          Wir schicken an Zahlungsdienstleister Ihre E-Mail-Adresse, Vorname, Nachname und Betrag. Wir erhalten Zuruck das Zahlungsstatus und Transaktion-ID.
           Der Zahlungsdienstleister ist für die Verarbeitung Ihrer Zahlungsdaten verantwortlich. 
         </p>
         <p>Wir sind gemäß Art. 6 Abs. 1 DSGVO berechtigt, diese Daten zu verarbeiten.</p>

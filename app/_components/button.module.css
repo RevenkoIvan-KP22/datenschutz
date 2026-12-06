@@ -1,0 +1,14 @@
+.primary {
+  display: inline-block;
+  font: inherit;
+  padding: 0.5rem 1.25rem;
+  color: var(--background);
+  background: var(--foreground);
+  border: 2px solid var(--foreground);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.primary:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,42 @@
+.notice {
+  padding: 0.75rem 1rem;
+  background: var(--surface);
+  border-left: 4px solid var(--foreground);
+  font-weight: 700;
+}
+
+.summary {
+  border-collapse: collapse;
+}
+
+.summary th,
+.summary td {
+  border: 1px solid;
+  padding: 8px 12px;
+  text-align: left;
+}
+
+.summary td:last-child {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.details {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.25rem 1.5rem;
+}
+
+.details dt {
+  font-weight: 700;
+}
+
+.details dd {
+  overflow-wrap: anywhere;
+}
+
+.details code {
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 1.125rem;
+  letter-spacing: 0.05em;
+}

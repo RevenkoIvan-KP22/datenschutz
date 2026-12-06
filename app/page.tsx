@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import AnimatedLogo from "./_components/AnimatedLogo";
+import BuyGameLink from "./_components/BuyGameLink";
 import styles from "./page.module.css";
 
 const IMAGE_SIZES = "(max-width: 63rem) calc(100vw - 3rem), 60rem";
@@ -54,6 +55,7 @@ export default function Home() {
         sizes={IMAGE_SIZES}
         className={styles.picture}
       />
+      <BuyGameLink />
     </main>
   );
 }

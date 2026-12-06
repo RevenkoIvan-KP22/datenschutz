@@ -1,78 +1,37 @@
 "use client";
 
-import { useState, type FocusEvent, type SubmitEvent } from "react";
-import { flushSync } from "react-dom";
-import styles from "./page.module.css";
+import { useState, type SubmitEvent } from "react";
 import Link from "next/link";
+import FieldError from "../_components/FieldError";
+import { textValue, useFormErrors, validateEmail, type FormErrors } from "../_components/formValidation";
+import styles from "../_components/form.module.css";
 
 type ValidatedField = "email" | "anliegen";
-type Errors = Partial<Record<ValidatedField, string>>;
 
 const VALIDATED_FIELDS: ValidatedField[] = ["email", "anliegen"];
-const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-function validate(data: FormData): Errors {
-  const errors: Errors = {};
-  const email = String(data.get("email") ?? "").trim();
-  const anliegen = String(data.get("anliegen") ?? "").trim();
-
-  if (!email) {
-    errors.email = "Bitte geben Sie Ihre E-Mail-Adresse ein.";
-  } else if (!EMAIL_PATTERN.test(email)) {
-    errors.email = "Bitte geben Sie eine gültige E-Mail-Adresse ein, zum Beispiel name@beispiel.at.";
-  }
-
-  if (!anliegen) {
-    errors.anliegen = "Bitte beschreiben Sie Ihr Anliegen.";
-  }
-
-  return errors;
-}
-
-function FieldError({ id, message }: { id: string; message?: string }) {
-  if (!message) return null;
-  return (
-    <p id={id} className={styles.error}>
-      <strong>Fehler:</strong> {message}
-    </p>
-  );
+function validate(data: FormData): FormErrors<ValidatedField> {
+  return {
+    email: validateEmail(textValue(data, "email")),
+    anliegen: textValue(data, "anliegen") ? undefined : "Bitte beschreiben Sie Ihr Anliegen.",
+  };
 }
 
 export default function ContactForm() {
-  const [errors, setErrors] = useState<Errors>({});
+  const { errors, errorProps, revalidate, validateForm } = useFormErrors(VALIDATED_FIELDS, validate);
   const [status, setStatus] = useState("");
-
-  function errorProps(field: ValidatedField) {
-    return errors[field]
-      ? { "aria-invalid": true, "aria-describedby": `${field}-fehler` }
-      : {};
-  }
 
   function handleSubmit(event: SubmitEvent<HTMLFormElement>) {
     event.preventDefault();
     const form = event.currentTarget;
-    const nextErrors = validate(new FormData(form));
-    const firstInvalid = VALIDATED_FIELDS.find((field) => nextErrors[field]);
 
-    flushSync(() => {
-      setErrors(nextErrors);
-      setStatus(firstInvalid ? "" : "Vielen Dank für Ihre Nachricht! Wir melden uns so bald wie möglich.");
-    });
-
-    if (firstInvalid) {
-      document.getElementById(firstInvalid)?.focus();
+    if (!validateForm(form)) {
+      setStatus("");
       return;
     }
 
+    setStatus("Vielen Dank für Ihre Nachricht! Wir melden uns so bald wie möglich.");
     form.reset();
-  }
-
-  function handleBlur(event: FocusEvent<HTMLInputElement | HTMLTextAreaElement>) {
-    const field = event.currentTarget.name as ValidatedField;
-    const form = event.currentTarget.form;
-    if (!errors[field] || !form) return;
-    const fieldError = validate(new FormData(form))[field];
-    setErrors((previous) => ({ ...previous, [field]: fieldError }));
   }
 
   return (
@@ -97,7 +56,7 @@ export default function ContactForm() {
           type="email"
           autoComplete="email"
           required
-          onBlur={handleBlur}
+          onBlur={revalidate}
           {...errorProps("email")}
         />
         <FieldError id="email-fehler" message={errors.email} />
@@ -110,7 +69,7 @@ export default function ContactForm() {
           name="anliegen"
           rows={6}
           required
-          onBlur={handleBlur}
+          onBlur={revalidate}
           {...errorProps("anliegen")}
         />
         <FieldError id="anliegen-fehler" message={errors.anliegen} />
