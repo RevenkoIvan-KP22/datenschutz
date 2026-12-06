@@ -6,3 +6,14 @@
 .media {
   display: block;
 }
+
+.licenses {
+  border-collapse: collapse;
+}
+
+.licenses th,
+.licenses td {
+  border: 1px solid;
+  padding: 8px 12px;
+  text-align: left;
+}

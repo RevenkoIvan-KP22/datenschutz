@@ -37,6 +37,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               <li><Link href="/impressum">Impressum</Link></li>
               <li><Link href="/barrierefreiheit">Barrierefreiheitserklärung</Link></li>
               <li><Link href="/spiel">Spiel</Link></li>
+              <li><Link href="/warenkorb">Warenkorb</Link></li>
               <li><CookieSettingsButton /></li>
             </ul>
           </nav>

@@ -58,7 +58,7 @@ export default function Home() {
         <CookieTable />
 
         <h4>5. Hosting</h4>
-        <p>Unsere Web-Seite wird bei einem externem Dienstleister gehostet. </p>
+        <p>Unsere Web-Seite wird bei einem externen Dienstleister gehostet. </p>
         <p>Hoster: Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA</p>
         <p>Server-Standort: Deutschland</p>
         <p>Wir schicken keine Daten an Drittländern.</p>

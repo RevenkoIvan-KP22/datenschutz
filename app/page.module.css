@@ -1,3 +1,15 @@
+.audio {
+  display: block;
+}
+
+.slogan {
+  font-size: 1.25rem;
+}
+
+.figure + .figure {
+  margin-top: 2rem;
+}
+
 .picture {
   display: block;
   width: 100%;
@@ -5,9 +17,14 @@
   height: auto;
 }
 
-.links {
-  list-style: none;
+.caption {
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
+  margin-top: 0.25rem;
+}
+
+.credit {
+  font-size: 0.875rem;
+  font-style: italic;
 }
