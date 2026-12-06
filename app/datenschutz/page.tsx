@@ -28,35 +28,46 @@ export default function Home() {
         <h4>3. Zweck der Verarbeitung</h4>
         <h6>Kontaktdaten: E-Mail-Adresse</h6>
         <p>Wir verarbeiten Ihre E-Mail-Adresse, um den Lizenzschlüssel des Spiels an Ihnen schicken zu können. </p>
+        <p>Wir sind gemäß Art. 6 Abs. 1 DSGVO berechtigt, diese Daten zu verarbeiten.</p>
 
         <h6>Identifikationsdaten: Vorname, Nachname</h6>
         <p>Die Vorname und Nachname aus dem Kontaktformular sind optional. Wir verarbeiten Ihre Vorname und Nachname, um Sie höflich
           kontaktieren zu können. </p>
+        <p>Wir sind gemäß Art. 6 Abs. 1 DSGVO berechtigt, diese Daten zu verarbeiten.</p>
 
         <h6>Technische daten: IP-Adresse, Betriebssystem, User-Agent</h6>
         <p>Um die Sicherheitsmaßnahmen der Web-Seite implementieren zu können, brauchen wir Ihre IP-Adresse, Betriebssystem und User-Agent.
           Diese Daten erlauben uns, die DDoS-Angriffe zu mitigieren und die Ratenbegrenzung der Web-Seite einzubauen. 
         </p>
+        <p>Wir sind gemäß Art. 6 Abs. 1 DSGVO berechtigt, diese Daten zu verarbeiten.</p>
 
         <h6>Inhalt Ihrer Nachricht vom Kontaktformular</h6>
         <p>Wir verarbeiten Ihre Nachricht vom Kontaktformular, um Ihr Anliegen erfüllen zu können. </p>
+        <p>Wir sind gemäß Art. 6 Abs. 1 DSGVO berechtigt, diese Daten zu verarbeiten.</p>
 
         <h6>Vertragsdaten: Spiel, Lizenzschlüssel, Bestellnummer, Rechnung</h6>
         <p>Wir verarbeiten diese Daten, um den Kauf abschließen zu können und das Herunterlade-Link und den Lizenzschlüssel des Spiels 
           schicken zu können. </p>
+        <p>Wir sind gemäß Art. 6 Abs. 1 DSGVO berechtigt, diese Daten zu verarbeiten.</p>
 
-        <h6>Cookies</h6>
+        <h4>4. Cookies</h4>
         <p>Unsere Web-Seite verwendet technische Cookies.</p>
 
-        <h4>4. Hosting</h4>
+        <h4>5. Hosting</h4>
         <p>Unsere Web-Seite wird bei einem externem Dienstleister gehostet. </p>
         <p>Hoster: Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA</p>
         <p>Server-Standort: Deutschland</p>
-
-        <h4>5. Hosting</h4>
         <p>Wir schicken keine Daten an Drittländern.</p>
 
-        <h4>6. Ihre Rechte</h4>
+        <h4>6. Zahlung</h4>
+        <p>
+          Während des Kaufs des Spieles sollen Sie Ihre Zahlungsdaten bei unserem Zahlungsdienstleister eingeben. 
+          Wir schicken an Zahlungsdienstleister Ihre E-Mail-Adresse und Betrag. Wir erhalten Zuruck das Zahlungsstatus und Transaktion-ID.
+          Der Zahlungsdienstleister ist für die Verarbeitung Ihrer Zahlungsdaten verantwortlich. 
+        </p>
+        <p>Wir sind gemäß Art. 6 Abs. 1 DSGVO berechtigt, diese Daten zu verarbeiten.</p>
+
+        <h4>7. Ihre Rechte</h4>
         <ul className={styles['list']}>
           <li>Gemäß Art. 15 DSGVO haben Sie Recht auf Auskunft.</li>
           <li>Gemäß Art. 16 DSGVO haben Sie Recht auf Berichtigung.</li>
