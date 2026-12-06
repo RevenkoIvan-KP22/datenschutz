@@ -8,10 +8,6 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   reactCompiler: true,
-  i18n: {
-    locales: ["de"],
-    defaultLocale: "de",
-  },
 };
 
 export default nextConfig;
